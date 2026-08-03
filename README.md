@@ -1,4 +1,4 @@
-# Walllet API - Backend
+# Wallet API - Backend
 
 API RESTful desarrollada con **Spring Boot** para la gestión de finanzas personales, control de ingresos/gastos por categorías y administración de gastos grupales.
 
@@ -40,10 +40,3 @@ Asegúrate de contar con lo siguiente instalado en tu entorno local:
 * **PostgreSQL** corriendo en local o en un contenedor Docker
 
 ---
-
-## Configuración y Ejecución
-
-1. **Clonar el repositorio:**
-   ```bash
-   git clone [https://github.com/jro51/wallet-backend.git](https://github.com/jro51/wallet-backend.git)
-   cd wallet-backend
